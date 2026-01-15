@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Lab6.React/lab6.react.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
